@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10192a">
+<title>To Imjung — Our Next Episode</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--navy:#10192a;--ink:#172337;--cream:#fff8f1;--pink:#f3b8bd;--gold:#e8c88f;--muted:#aab4c5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--navy);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(circle at 12% 18%,#4a343955,transparent 35%),radial-gradient(circle at 88% 70%,#92704a22,transparent 32%),linear-gradient(145deg,#08090e,#17151a 55%,#090b11)}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:10;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E")}
+
+a{color:inherit;text-decoration:none}.serif{font-family:'Playfair Display',serif}.nav{position:absolute;top:0;left:0;width:100%;padding:24px 7vw;display:flex;justify-content:space-between;align-items:center;z-index:5}.brand{letter-spacing:.22em;font-size:11px;color:#f4d8c5}.nav span:last-child{font-size:11px;letter-spacing:.18em;color:#d7dce5}
+.hero{min-height:100svh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:4vw;padding:105px 9vw 70px;position:relative;isolation:isolate}.hero:before,.hero:after{content:"";position:absolute;left:0;right:0;height:22px;background:#050a12;z-index:2;opacity:.72}.hero:before{top:0}.hero:after{bottom:0}.hero-copy{position:relative;z-index:3}
+.hero-copy{max-width:610px}.hubby-greeting{font:italic 27px 'Playfair Display',serif;color:var(--pink);margin-bottom:18px;text-shadow:0 0 24px #f3b8bd55}.eyebrow{color:var(--gold);letter-spacing:.22em;font-size:10px;text-transform:uppercase;margin-bottom:26px}.hero-main-title{font-size:clamp(43px,6.4vw,82px)!important;line-height:1.04!important;letter-spacing:-.045em!important;max-width:760px}.hero-main-title em{font-size:.78em}.hero-dedication{font:italic 20px 'Playfair Display',serif!important;color:#f2d6c7!important;margin:0 0 8px!important}.hero h1{font:600 clamp(55px,8vw,108px)/.98 'Playfair Display',serif;margin:0 0 25px;letter-spacing:-.055em}.hero h1 em{font-style:italic;color:var(--pink)}.hero p{color:#c6cfdb;line-height:1.8;max-width:450px;font-size:15px}.cta{display:inline-flex;align-items:center;gap:13px;border:1px solid #c9a96e88;padding:15px 21px;margin-top:24px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;transition:.3s}.cta:hover{background:#e8c88f;color:#152034;transform:translateY(-3px)}
+.portrait-wrap{position:relative;justify-self:center;width:min(360px,80%);padding:12px;border:1px solid #c9a96e88;transform:rotate(2deg)}.portrait-wrap:before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid #f3b8bd66;z-index:-1}.portrait{width:100%;height:500px;object-fit:cover;object-position:center 30%;display:block;filter:saturate(.82)}.photo-note{position:absolute;bottom:-26px;right:-22px;background:var(--cream);color:var(--ink);padding:13px 17px;font:italic 14px 'Playfair Display',serif;transform:rotate(-4deg)}
+.stamp{position:absolute;right:7vw;top:18%;border:1px solid #e8c88f66;border-radius:50%;width:90px;height:90px;display:grid;place-items:center;text-align:center;color:var(--gold);font-size:9px;letter-spacing:.16em;transform:rotate(12deg)}
+.scroll{position:absolute;bottom:24px;left:9vw;color:#9ba9bc;font-size:9px;letter-spacing:.22em;text-transform:uppercase}
+section{padding:110px 9vw}.section-tag{font-size:10px;letter-spacing:.25em;color:var(--gold);text-transform:uppercase;margin-bottom:18px}.section-tag:before{content:"✦  ";color:var(--pink)}.section-title{font:500 clamp(36px,5vw,60px)/1.08 'Playfair Display',serif;margin:0 0 24px}.intro{max-width:680px;color:#c5ceda;line-height:1.9;font-size:15px}
+.letter-section{background:#f8eee8;color:#1d293b;position:relative}.letter-section .section-tag{color:#a46d75}.letter-card{max-width:760px;margin:45px auto 0;background:#fffaf6;padding:clamp(28px,6vw,65px);box-shadow:0 25px 70px #17233718;position:relative}.letter-card:before{content:"";position:absolute;inset:12px;border:1px solid #d9b9ad;pointer-events:none}.letter-card.locked .letter-content{filter:blur(7px);opacity:.22;user-select:none;pointer-events:none}.letter-lock{position:absolute;z-index:2;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px;background:#fffaf6eF;color:#263247}.letter-lock .lock-icon{font-size:34px;margin-bottom:14px}.letter-lock h3{font:italic 30px 'Playfair Display',serif;margin:0 0 10px;color:#9b6670}.letter-lock p{font-size:12px;line-height:1.7;color:#586274;max-width:300px}.letter-lock .unlock-time{font-size:10px;letter-spacing:.15em;color:#a46d75;text-transform:uppercase;margin-top:12px}.letter-card p{font:16px/2 'DM Sans',sans-serif;color:#455064;position:relative}.letter-card .salute{font:italic 27px 'Playfair Display',serif;color:#9b6670}.signature{font:italic 25px 'Playfair Display',serif;color:#9b6670;margin-top:30px}
+.chapters{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:45px}.chapter{border:1px solid #ffffff24;padding:27px 24px;min-height:190px;background:linear-gradient(145deg,#ffffff0d,#ffffff03);transition:.3s;position:relative;overflow:hidden}.chapter:after{content:"";position:absolute;width:90px;height:90px;border:1px solid #e8c88f22;border-radius:50%;right:-35px;bottom:-42px;box-shadow:0 0 0 12px #e8c88f08,0 0 0 24px #e8c88f05}.chapter:hover{transform:translateY(-5px);border-color:#e8c88f88;background:#ffffff0d}.chapter small{color:var(--gold);letter-spacing:.2em}.chapter h3{font:24px 'Playfair Display',serif;margin:22px 0 10px}.chapter p{color:#b9c4d2;font-size:13px;line-height:1.7;margin:0}
+.dreams{background:radial-gradient(ellipse at 85% 20%,#a77b5a22,transparent 32%),linear-gradient(120deg,#100f14,#211b20);position:relative;overflow:hidden}.dreams:after{content:"SEOUL · SOMEWHERE IN OUR NEXT SEASON";display:block;margin-top:65px;text-align:center;color:#c9a96e66;font-size:9px;letter-spacing:.32em}.dream-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.dream-list{display:grid;gap:16px}.dream-item{border-bottom:1px solid #ffffff26;padding:15px 0;display:flex;gap:18px;align-items:center}.dream-item b{font:23px 'Playfair Display',serif;color:var(--gold);font-weight:500}.dream-item span{color:#d3d9e1;font-size:14px}.dream-quote{font:italic clamp(28px,4vw,45px)/1.35 'Playfair Display',serif;color:#f5d7d0}
+.countdown{text-align:center;padding:100px 7vw;background:linear-gradient(#0c1524dd,#0c1524ee),url('assets/imjung.webp') center 38%/cover fixed}.countdown .section-title{margin-bottom:12px}.timer{display:flex;justify-content:center;gap:clamp(15px,5vw,55px);margin:38px 0}.timebox strong{display:block;font:clamp(35px,6vw,65px) 'Playfair Display',serif;color:var(--gold)}.timebox span{font-size:9px;letter-spacing:.2em;color:#c6ced8}.final-line{font:italic 22px 'Playfair Display',serif;color:#f3c6c6;margin-top:35px}
+footer{padding:35px 8vw;text-align:center;color:#9ca9bb;font-size:10px;letter-spacing:.16em;border-top:1px solid #ffffff1a}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:115px 8vw 80px;gap:55px}.hero h1{font-size:65px}.portrait-wrap{width:min(310px,82%)}.portrait{height:420px}.stamp{top:45%;right:5vw;width:70px;height:70px;font-size:8px}.scroll{left:8vw}.chapters{grid-template-columns:1fr}.chapter{min-height:0}.dream-grid{grid-template-columns:1fr;gap:35px}section{padding:80px 8vw}.countdown{background-attachment:scroll}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="brand">A LITTLE NEW YEAR GIFT</div><span>OUR STORY · EP. 01</span></header>
+<main>
+<section class="hero" id="home">
+ <div class="hero-copy">
+  <div class="hubby-greeting">Hey hubby ♡</div>
+  <div class="eyebrow">A story starring my favourite human · episode 01</div>
+  <h1 class="serif hero-main-title">To my sweetest<br><em>and dearest Imjung 💕</em></h1>
+  <p>From Nagaland to Jubail to Me, your story has its own beautiful scenes. Some people enter your life like a plot twist — and somehow become your favourite episode, your comfort character, and the person you want in every season.</p>
+  <a class="cta" href="#letter">▶ &nbsp; Start our next episode</a>
+ </div>
+ <div class="portrait-wrap"><img class="portrait" src="assets/imjung.webp" alt="Imjung by the sea"><div class="photo-note">main character energy ♡</div></div>
+ <div class="stamp">OUR<br>2027<br>SEASON</div>
+ <div class="scroll">Scroll to see the story ↓</div>
+</section>
+<section class="letter-section" id="letter">
+ <div class="section-tag">A note from your favourite person</div>
+ <h2 class="section-title">Before the next episode begins…</h2>
+ <div class="letter-card">
+  <div class="letter-lock" id="letterLock">
+   <div class="lock-icon">🔒</div>
+   <h3>A little letter for you…</h3>
+   <p>This page is keeping one tiny secret until the New Year. Come back at midnight, hubby ♡</p>
+   <div class="unlock-time">Unlocks · 1 January 2027 · 12:00 AM · Saudi time</div>
+  </div>
+  <div class="letter-content">
+
+  <div class="salute">Hey hubby ♡</div>
+  <p>Happy New Year, Imjunggg! 💗</p>
+  <p>A new year, a new chapter, and hopefully a thousand beautiful moments waiting for you. I genuinely hope 2027 is gentle with you, brings you happiness in the smallest ways, and gives you countless reasons to smile.</p>
+  <p>I hope you never stop doing the things that make your eyes light up. May your guitar always have a beautiful tune, your games bring you legendary wins, and your dreams slowly turn into the kind of reality you've always imagined.</p>
+  <p>I hope one day you get to visit South Korea, explore all those places you've seen in your favourite K-dramas, and collect every little piece of merchandise your heart has been wishing for. And until that day comes, I hope life gives you plenty of adventures worth remembering.</p>
+  <p>Thank you for being such a lovely part of my life. Even the simplest conversations, random laughs, silly moments, and little memories become special when they're shared with the right person. You deserve people who appreciate you, days that make you happy, and a year filled with love, peace, and beautiful surprises.</p>
+  <p>No matter what this next season brings, I hope you always remember that someone is cheering for you, believing in you, and wishing the very best for you.</p>
+  <p>Here's to more memories, more laughter, and many more seasons of our story. 🥹💕</p>
+  <p class="signature">Your forever-supportive bestie ♡</p>
+  </div>
+ </div>
+</section>
+<section id="episodes">
+ <div class="section-tag">The story so far</div><h2 class="section-title">Three things that make<br>this season iconic.</h2>
+ <div class="chapters">
+  <article class="chapter"><small>CHAPTER 01 · THE PLAYER</small><h3>Game on 🎮</h3><p>May your lag be low, your wins be legendary, and your next victory screen be worth celebrating.</p></article>
+  <article class="chapter"><small>CHAPTER 02 · THE MUSIC</small><h3>Little melodies 🎸</h3><p>Guitar strings, keyboard melodies, and all the music that makes ordinary days feel cinematic.</p></article>
+  <article class="chapter"><small>CHAPTER 03 · THE COLLECTOR</small><h3>Merch paradise ✨</h3><p>May your favourite K-drama merch find its way to you. The collection must grow, obviously.</p></article>
+ </div>
+</section>
+<section class="dreams">
+ <div class="dream-grid">
+  <div><div class="section-tag">A wish list for the main character</div><h2 class="section-title">The next big<br>scenes of your life.</h2><div class="dream-list">
+   <div class="dream-item"><b>01</b><span>South Korea — the dream destination 🇰🇷</span></div>
+   <div class="dream-item"><b>02</b><span>Jubail days and more beautiful moments in your favourite place, Saudi Arabia 🇸🇦</span></div>
+   <div class="dream-item"><b>03</b><span>New songs, new games, new memories</span></div>
+   <div class="dream-item"><b>04</b><span>All the K-drama merch your heart desires</span></div>
+  </div></div>
+  <div class="dream-quote">“May your life feel like a K-drama — but with all the happy endings, and none of the unnecessary heartbreak.”</div>
+ </div>
+</section>
+<section class="countdown" id="newyear">
+ <div class="section-tag">A new season is almost here</div><h2 class="section-title">Hello, 2027.</h2>
+ <p class="intro" style="margin:auto">A fresh year. A fresh chapter. Same favourite people.</p>
+ <div class="timer" id="timer"><div class="timebox"><strong id="days">00</strong><span>DAYS</span></div><div class="timebox"><strong id="hours">00</strong><span>HOURS</span></div><div class="timebox"><strong id="minutes">00</strong><span>MINUTES</span></div><div class="timebox"><strong id="seconds">00</strong><span>SECONDS</span></div></div>
+ <div class="final-line" id="finalLine">To more episodes together. Happy New Year, babee! ♡</div>
+</section>
+</main>
+<footer>A STORY IN A MILLION LITTLE SCENES · FOR IMJUNG · 2027</footer>
+<script>
+const target = new Date('2027-01-01T00:00:00+03:00').getTime();
+function tick(){const diff=target-Date.now();if(diff<=0){const lock=document.getElementById('letterLock');if(lock)lock.style.display='none';const card=document.querySelector('.letter-card');if(card)card.classList.remove('locked');document.getElementById('timer').innerHTML='<div class="timebox"><strong>2027</strong><span>HAPPY NEW YEAR</span></div>';document.getElementById('finalLine').textContent='The next episode starts now. Happy New Year, Imjung! ♡';return}
+const vals=[Math.floor(diff/86400000),Math.floor(diff/3600000)%24,Math.floor(diff/60000)%60,Math.floor(diff/1000)%60];
+['days','hours','minutes','seconds'].forEach((id,i)=>document.getElementById(id).textContent=String(vals[i]).padStart(2,'0'))}
+const letterCard=document.querySelector('.letter-card');if(Date.now()<target&&letterCard)letterCard.classList.add('locked');tick();setInterval(tick,1000);
+</script>
+</body></html>
